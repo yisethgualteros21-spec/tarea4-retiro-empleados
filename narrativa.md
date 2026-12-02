@@ -1,0 +1,11 @@
+### ¿Qué analicé?
+Analicé 1.470 registros del conjunto ficticio IBM HR Analytics Employee Attrition & Performance, el mismo utilizado en la Tarea 3. Cada fila reúne características laborales y señala si existe o no retiro. Comparé los ingresos mensuales, la experiencia, la antigüedad y las horas extra para describir diferencias entre grupos. Los ingresos conservan las unidades del archivo y no se interpretan como pesos colombianos. Este ejercicio no representa a mi lugar de trabajo ni permite evaluar a personas reales.
+
+### ¿Qué encontré?
+En el archivo hay 237 registros con retiro, equivalentes al 16,12 %. El ingreso medio es de 4.787,09 unidades en los registros con retiro y de 6.832,74 en los registros sin retiro. La proporción con retiro es del 30,53 % entre quienes registran horas extra y del 10,44 % entre quienes no las registran. La antigüedad media también es menor en el grupo con retiro: 5,13 frente a 7,37 años.
+
+### ¿Qué significa?
+Las diferencias permiten identificar asuntos que merecen revisión conjunta. Los grupos pueden tener distintas funciones, niveles de cargo y trayectorias; por eso, las cifras no prueban que el salario o las horas extra causen el retiro. Tampoco describen una tasa anual, porque no hay fechas de seguimiento. En estos datos, quienes acumulan más años de experiencia laboral suelen registrar ingresos mensuales más altos. Esta relación no demuestra que aumentar la experiencia, por sí sola, produzca un aumento del ingreso. Para una revisión de remuneraciones conviene comparar también los cargos y niveles de responsabilidad, y contrastar el patrón con información real antes de tomar decisiones.
+
+### ¿Qué se recomendaría?
+En una aplicación futura con datos reales, recomendaría revisar la distribución de horas extra por cargo, comparar remuneraciones entre funciones equivalentes y escuchar los motivos de salida. También convendría seguir las condiciones de ingreso y acompañamiento del personal reciente. Estas acciones serían puntos de partida para investigar, no medidas cuya eficacia haya quedado demostrada. Conservaría los tamaños de los grupos junto a sus porcentajes y reuniría información temporal antes de evaluar cambios. No usaría este archivo ficticio para decidir sobre empleados particulares.
